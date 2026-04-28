@@ -1,0 +1,35 @@
+catalog:
+  "@tanstack/browser-db-sqlite-persistence": ^0.1.9
+  "@tanstack/db": ^0.6.5
+  "@tanstack/query-core": ^5.100.3
+  "@tanstack/query-db-collection": ^1.0.36
+  "@tanstack/react-db": ^0.1.83
+  "@tanstack/react-devtools": ^0.10.2
+  "@tanstack/react-query": ^5.100.5
+  "@tanstack/react-query-devtools": ^5.100.5
+  "@tanstack/react-router": ^1.168.25
+  "@tanstack/react-router-devtools": ^1.166.13
+  "@tanstack/react-router-ssr-query": ^1.166.12
+  "@tanstack/react-start": ^1.167.50
+  "@tanstack/devtools-vite": ^0.6.0
+  "@types/node": ^24.12.2
+  "@typescript/native-preview": 7.0.0-dev.20260425.1
+  typescript: ^5.9.3
+  vite: npm:@voidzero-dev/vite-plus-core@latest
+  vite-plus: ^0.1.19
+  vitest: npm:@voidzero-dev/vite-plus-test@latest
+
+catalogMode: prefer
+onlyBuiltDependencies:
+  - "@journeyapps/wa-sqlite"
+  - "@tailwindcss/oxide"
+overrides:
+  vite: "catalog:"
+  vitest: "catalog:"
+peerDependencyRules:
+  allowAny:
+    - vite
+    - vitest
+  allowedVersions:
+    vite: "*"
+    vitest: "*"
